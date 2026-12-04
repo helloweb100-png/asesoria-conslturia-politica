@@ -116,7 +116,7 @@ p + p { margin-top: 1rem; }
 .nav.is-hide { transform: translateY(-110%); }
 .nav__in { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .brand { display: inline-flex; align-items: center; gap: .6rem; font: 600 1.35rem/1 var(--ff-d); color: var(--tx-d); }
-.brand__mark { width: 26px; height: 44px; margin-block: -2px; }
+.brand__mark { width: 44px; height: 26px; }
 .nav__links, .nav__cta { display: none; }
 .burger { position: relative; width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(201,162,74,.5); display: grid; place-content: center; gap: 6px; }
 .burger span { display: block; width: 20px; height: 2px; background: var(--gold-l); transition: transform .4s var(--ease); }
